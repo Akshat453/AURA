@@ -29,9 +29,9 @@
     "check": "node bin/config-check.js"
   },
   "dependencies": {
-    "@google/genai": "^3.3.0",
+    "@google/genai": "^3.6.1",
     "@peculiar/x509": "^3.1.0",
-    "better-sqlite3": "^13.1.1",
+    "better-sqlite3": "^13.2.0",
     "busboy": "^1.6.0",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
@@ -40,13 +40,13 @@
     "pino": "^10.4.0",
     "reflect-metadata": "^0.2.2",
     "saxes": "^6.0.0",
-    "undici": "^8.12.4",
+    "undici": "^8.13.1",
     "ws": "^8.23.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.14.0",
+    "eslint": "^10.15.0",
     "globals": "^17.14.0"
   }
 }
